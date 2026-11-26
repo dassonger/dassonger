@@ -12,7 +12,7 @@
       <stop offset=".35" stop-color="#ddd" stop-opacity=".4"/>
       <stop offset="1" stop-color="#ddd" stop-opacity="0"/>
     </radialGradient>
-    <clipPath id="frame"><rect x="1" y="1" width="898" height="508" rx="18"/></clipPath>
+    <clipPath id="frame"><rect width="900" height="510" rx="18"/></clipPath>
     <pattern id="dots" width="16" height="16" patternUnits="userSpaceOnUse">
       <circle cx="2" cy="2" r="1" fill="#313131"/>
     </pattern>
@@ -40,7 +40,6 @@
         <animate attributeName="opacity" values=".06;.19;.04;.22;.06" keyTimes="0;.16;.41;.73;1" calcMode="spline" keySplines=".42 0 .58 1;.42 0 .58 1;.42 0 .58 1;.42 0 .58 1" dur="12s" repeatCount="indefinite"/>
       </rect>
     </g>
-    <path d="M1 49H899M1 245H899" stroke="#393939"/>
     <circle cx="34" cy="25" r="5" fill="#e0e0e0"/>
     <circle cx="51" cy="25" r="5" fill="#a0a0a0"/>
     <circle cx="68" cy="25" r="5" fill="#666"/>
@@ -112,8 +111,8 @@
           <animate attributeName="opacity" values="0;.39;0;0" keyTimes="0;.05;.27;1" calcMode="spline" keySplines=".42 0 .58 1;.4 0 .55 1;0 0 1 1" begin="1.3s" dur="12s" repeatCount="indefinite"/>
         </circle>
       </g>
-      <rect class="motion" x="247" y="192" width="7" height="16" rx="1" fill="#aaa" aria-hidden="true">
-        <animate attributeName="opacity" values=".57;.35;.57" calcMode="spline" keySplines=".42 0 .58 1;.42 0 .58 1" dur="4s" repeatCount="indefinite"/>
+      <rect class="motion" x="245" y="192" width="1" height="15" fill="#ccc" aria-hidden="true">
+        <animate attributeName="opacity" values="1;0" keyTimes="0;.5" calcMode="discrete" dur="1s" repeatCount="indefinite"/>
       </rect>
       <g font-size="15" font-weight="700" letter-spacing="1" text-anchor="middle" fill="#ededed">
         <text x="166" y="312">DUBAI</text>
@@ -125,5 +124,4 @@
       </g>
     </g>
   </g>
-  <path d="M19 1H881A18 18 0 0 1 899 19V491A18 18 0 0 1 881 509H19" fill="none" stroke="#383838"/>
 </svg>

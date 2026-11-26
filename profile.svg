@@ -1,0 +1,129 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="510" viewBox="0 0 900 510" role="img" aria-labelledby="title desc">
+  <title id="title">dasser | Software Development</title>
+  <desc id="desc">I develop private security software and custom software for companies. Official website: das.ong. Connected cities: DUBAI, ABU-DHABI, LISBON, AMSTERDAM, BERLIN, LONDON.</desc>
+  <style>
+    @media (prefers-reduced-motion: reduce) {
+      .motion { display: none; }
+    }
+  </style>
+  <defs>
+    <radialGradient id="signal">
+      <stop stop-color="#fff" stop-opacity=".9"/>
+      <stop offset=".35" stop-color="#ddd" stop-opacity=".4"/>
+      <stop offset="1" stop-color="#ddd" stop-opacity="0"/>
+    </radialGradient>
+    <clipPath id="frame"><rect x="1" y="1" width="898" height="508" rx="18"/></clipPath>
+    <pattern id="dots" width="16" height="16" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1" fill="#313131"/>
+    </pattern>
+    <pattern id="twinkle-a" width="112" height="96" patternUnits="userSpaceOnUse">
+      <circle cx="18" cy="18" r="1" fill="#8a8a8a"/>
+      <circle cx="82" cy="50" r="1" fill="#8a8a8a"/>
+      <circle cx="50" cy="82" r="1" fill="#8a8a8a"/>
+    </pattern>
+    <pattern id="twinkle-b" width="144" height="112" patternUnits="userSpaceOnUse">
+      <circle cx="66" cy="2" r="1" fill="#848484"/>
+      <circle cx="114" cy="66" r="1" fill="#848484"/>
+      <circle cx="18" cy="98" r="1" fill="#848484"/>
+    </pattern>
+  </defs>
+  <g clip-path="url(#frame)">
+    <rect width="900" height="510" fill="#101010"/>
+    <rect width="900" height="49" fill="#202020"/>
+    <rect y="245" width="900" height="265" fill="#131313"/>
+    <rect x="31" y="263" width="838" height="224" fill="url(#dots)" opacity=".64"/>
+    <g class="motion" aria-hidden="true">
+      <rect x="31" y="263" width="838" height="224" fill="url(#twinkle-a)" opacity=".04">
+        <animate attributeName="opacity" values=".04;.24;.06;.15;.04" keyTimes="0;.24;.5;.7;1" calcMode="spline" keySplines=".42 0 .58 1;.42 0 .58 1;.42 0 .58 1;.42 0 .58 1" dur="12s" repeatCount="indefinite"/>
+      </rect>
+      <rect x="31" y="263" width="838" height="224" fill="url(#twinkle-b)" opacity=".06">
+        <animate attributeName="opacity" values=".06;.19;.04;.22;.06" keyTimes="0;.16;.41;.73;1" calcMode="spline" keySplines=".42 0 .58 1;.42 0 .58 1;.42 0 .58 1;.42 0 .58 1" dur="12s" repeatCount="indefinite"/>
+      </rect>
+    </g>
+    <path d="M1 49H899M1 245H899" stroke="#393939"/>
+    <circle cx="34" cy="25" r="5" fill="#e0e0e0"/>
+    <circle cx="51" cy="25" r="5" fill="#a0a0a0"/>
+    <circle cx="68" cy="25" r="5" fill="#666"/>
+    <g font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">
+      <text x="88" y="30" font-size="14" fill="#c0c0c0">~/dassonger</text>
+      <text x="868" y="30" text-anchor="end" font-size="13" fill="#aaa">zsh</text>
+      <text x="32" y="116" font-weight="700" font-size="58" letter-spacing="-3" fill="#f2f2f2">dasser</text>
+      <text x="35" y="154" font-size="18" fill="#d0d0d0">I develop private security software and custom software for companies.</text>
+      <rect x="32" y="179" width="836" height="43" rx="6" fill="#191919" stroke="#3d3d3d"/>
+      <text x="47" y="205" font-size="14" fill="#aaa">$ website</text>
+      <text x="147" y="205" font-size="16" font-weight="700" fill="#f2f2f2">das.ong</text>
+      <path d="M225 199h10m-4-4 4 4-4 4" stroke="#ccc" stroke-width="1.35" fill="none"/>
+      <g stroke="#606060" stroke-width="1.3" fill="none">
+        <path d="M160 307H423L736 432M449 307H736M160 432H449L736 307M449 432H736"/>
+        <path d="M160 307V432M449 307V432M736 307V432" stroke="#505050" stroke-dasharray="3 5"/>
+      </g>
+      <g class="motion" aria-hidden="true">
+        <g opacity="0">
+          <circle r="11" fill="url(#signal)"/><circle r="2" fill="#ddd"/>
+          <animateMotion path="M160 307H736" dur="12s" repeatCount="indefinite"/>
+          <animate attributeName="opacity" values="0;.65;.65;0;0" calcMode="spline" keySplines=".42 0 .58 1;0 0 1 1;.42 0 .58 1;0 0 1 1" keyTimes="0;.12;.83;.92;1" dur="12s" repeatCount="indefinite"/>
+        </g>
+        <g opacity="0">
+          <circle r="10" fill="url(#signal)"/><circle r="1.9" fill="#ddd"/>
+          <animateMotion path="M736 307L449 432H160" begin="2.8s" dur="12s" repeatCount="indefinite"/>
+          <animate attributeName="opacity" values="0;.65;.65;0;0" calcMode="spline" keySplines=".42 0 .58 1;0 0 1 1;.42 0 .58 1;0 0 1 1" keyTimes="0;.15;.82;.94;1" begin="2.8s" dur="12s" repeatCount="indefinite"/>
+        </g>
+        <g opacity="0">
+          <circle r="10" fill="url(#signal)"/><circle r="1.9" fill="#ddd"/>
+          <animateMotion path="M449 307L736 432H449" begin="5s" dur="12s" repeatCount="indefinite"/>
+          <animate attributeName="opacity" values="0;.65;.65;0;0" calcMode="spline" keySplines=".42 0 .58 1;0 0 1 1;.42 0 .58 1;0 0 1 1" keyTimes="0;.12;.82;.94;1" begin="5s" dur="12s" repeatCount="indefinite"/>
+        </g>
+      </g>
+      <g fill="#141414" stroke="#454545" stroke-width="1">
+        <rect x="80" y="284" width="160" height="46" rx="23"/>
+        <rect x="369" y="284" width="160" height="46" rx="23"/>
+        <rect x="656" y="284" width="160" height="46" rx="23"/>
+        <rect x="80" y="409" width="160" height="46" rx="23"/>
+        <rect x="369" y="409" width="160" height="46" rx="23"/>
+        <rect x="656" y="409" width="160" height="46" rx="23"/>
+      </g>
+      <g fill="#ccc">
+        <circle cx="99" cy="307" r="3.5"/><circle cx="388" cy="307" r="3.5"/><circle cx="675" cy="307" r="3.5"/>
+        <circle cx="99" cy="432" r="3.5"/><circle cx="388" cy="432" r="3.5"/><circle cx="675" cy="432" r="3.5"/>
+      </g>
+      <g class="motion" fill="none" stroke="#eee" aria-hidden="true">
+        <circle cx="99" cy="307" r="4" opacity="0">
+          <animate attributeName="r" values="4;9;9" keyTimes="0;.27;1" calcMode="spline" keySplines=".2 .42 .42 1;0 0 1 1" begin=".7s" dur="12s" repeatCount="indefinite"/>
+          <animate attributeName="opacity" values="0;.39;0;0" keyTimes="0;.05;.27;1" calcMode="spline" keySplines=".42 0 .58 1;.4 0 .55 1;0 0 1 1" begin=".7s" dur="12s" repeatCount="indefinite"/>
+        </circle>
+        <circle cx="388" cy="307" r="4" opacity="0">
+          <animate attributeName="r" values="4;9;9" keyTimes="0;.27;1" calcMode="spline" keySplines=".2 .42 .42 1;0 0 1 1" begin="2.2s" dur="12s" repeatCount="indefinite"/>
+          <animate attributeName="opacity" values="0;.39;0;0" keyTimes="0;.05;.27;1" calcMode="spline" keySplines=".42 0 .58 1;.4 0 .55 1;0 0 1 1" begin="2.2s" dur="12s" repeatCount="indefinite"/>
+        </circle>
+        <circle cx="675" cy="307" r="4" opacity="0">
+          <animate attributeName="r" values="4;9;9" keyTimes="0;.27;1" calcMode="spline" keySplines=".2 .42 .42 1;0 0 1 1" begin="3.8s" dur="12s" repeatCount="indefinite"/>
+          <animate attributeName="opacity" values="0;.39;0;0" keyTimes="0;.05;.27;1" calcMode="spline" keySplines=".42 0 .58 1;.4 0 .55 1;0 0 1 1" begin="3.8s" dur="12s" repeatCount="indefinite"/>
+        </circle>
+        <circle cx="99" cy="432" r="4" opacity="0">
+          <animate attributeName="r" values="4;9;9" keyTimes="0;.27;1" calcMode="spline" keySplines=".2 .42 .42 1;0 0 1 1" begin="4.1s" dur="12s" repeatCount="indefinite"/>
+          <animate attributeName="opacity" values="0;.39;0;0" keyTimes="0;.05;.27;1" calcMode="spline" keySplines=".42 0 .58 1;.4 0 .55 1;0 0 1 1" begin="4.1s" dur="12s" repeatCount="indefinite"/>
+        </circle>
+        <circle cx="388" cy="432" r="4" opacity="0">
+          <animate attributeName="r" values="4;9;9" keyTimes="0;.27;1" calcMode="spline" keySplines=".2 .42 .42 1;0 0 1 1" begin="2.7s" dur="12s" repeatCount="indefinite"/>
+          <animate attributeName="opacity" values="0;.39;0;0" keyTimes="0;.05;.27;1" calcMode="spline" keySplines=".42 0 .58 1;.4 0 .55 1;0 0 1 1" begin="2.7s" dur="12s" repeatCount="indefinite"/>
+        </circle>
+        <circle cx="675" cy="432" r="4" opacity="0">
+          <animate attributeName="r" values="4;9;9" keyTimes="0;.27;1" calcMode="spline" keySplines=".2 .42 .42 1;0 0 1 1" begin="1.3s" dur="12s" repeatCount="indefinite"/>
+          <animate attributeName="opacity" values="0;.39;0;0" keyTimes="0;.05;.27;1" calcMode="spline" keySplines=".42 0 .58 1;.4 0 .55 1;0 0 1 1" begin="1.3s" dur="12s" repeatCount="indefinite"/>
+        </circle>
+      </g>
+      <rect class="motion" x="247" y="192" width="7" height="16" rx="1" fill="#aaa" aria-hidden="true">
+        <animate attributeName="opacity" values=".57;.35;.57" calcMode="spline" keySplines=".42 0 .58 1;.42 0 .58 1" dur="4s" repeatCount="indefinite"/>
+      </rect>
+      <g font-size="15" font-weight="700" letter-spacing="1" text-anchor="middle" fill="#ededed">
+        <text x="166" y="312">DUBAI</text>
+        <text x="455" y="312">ABU-DHABI</text>
+        <text x="742" y="312">LISBON</text>
+        <text x="166" y="437">AMSTERDAM</text>
+        <text x="455" y="437">BERLIN</text>
+        <text x="742" y="437">LONDON</text>
+      </g>
+    </g>
+  </g>
+  <path d="M19 1H881A18 18 0 0 1 899 19V491A18 18 0 0 1 881 509H19" fill="none" stroke="#383838"/>
+</svg>

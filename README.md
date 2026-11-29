@@ -1,3 +1,3 @@
-[![dasser — Developer of private security software and custom software for companies. City network: Dubai, Abu Dhabi, Lisbon, Amsterdam, Berlin, London.](profile.gif)](https://das.ong)
+[![dasser · Security software and custom software for companies. Selected projects: GoCode and Pulse. GitHub: @dassonger.](github-profile.png)](https://das.ong)
 
 [Official website · das.ong](https://das.ong)
